@@ -69,7 +69,7 @@ Die meisten Einträge haben keinen Text, vermutlich weil Verbraucher der Veröff
 
 ## Einrichtung
 
-Getestet mit Python 3.12 unter Windows in VS Code (mit Jupyter). Neuere Python-Versionen werden von spaCy 3.8 laut Paketangaben derzeit nicht unterstützt.
+Getestet mit Python 3.12 unter Windows in VS Code (mit Jupyter); andere Python-Versionen wurden nicht geprüft.
 
 ```bash
 git clone https://github.com/jonathanAkammerer/consumer-complaints-topic-modeling.git
