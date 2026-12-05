@@ -81,7 +81,7 @@ pip install -r requirements.txt
 
 Das spaCy-Sprachmodell `en_core_web_sm` wird über `requirements.txt` mitinstalliert.
 
-**Daten:** Den Datensatz von Kaggle herunterladen (Link siehe Abschnitt „Daten") und als `data/rows.csv` ablegen. Ohne Originaldaten kann `01` übersprungen werden: `02` greift dann automatisch auf die kleine Stichprobe `sample/sample_500.csv` zurück. Mit 500 Beschwerden sind die Themen aber wenig interpretierbar.
+**Daten:** Den Datensatz von Kaggle herunterladen ([https://www.kaggle.com/datasets/selener/consumer-complaint-database]) und als `data/rows.csv` ablegen. Danach die Notebooks `01` bis `06` der Reihe nach ausführen.
 
 **Ausführung:** Die Notebooks in VS Code mit dem Kernel der virtuellen Umgebung (`venv`) öffnen und in der Reihenfolge `01` bis `06` jeweils mit „Run All" ausführen. `03` bis `06` lesen das Ergebnis von `02` (`data/tokens_final.pkl`). Ungefähre Laufzeiten: `02` 4 bis 6 Minuten (spaCy), `04` 3 bis 4 Minuten, `06` etwa 2 Minuten. `05` lädt standardmäßig die gespeicherten Coherence-Werte aus `results/`; mit `RECOMPUTE = True` werden sie neu berechnet (etwa 15 Minuten).
 
